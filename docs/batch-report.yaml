@@ -1,0 +1,41 @@
+batch:
+  name: "Implementasi aplikasi POS Baso Gerobakan Jono"
+  status: partial
+tasks:
+  - id: T000
+    description: Repository discovery
+    status: pass
+  - id: T001
+    description: Backend foundation, database, dan migration
+    status: pass
+  - id: T002
+    description: Authentication dan RBAC
+    status: pass
+  - id: T003
+    description: Menu, stok, dan stock movement
+    status: pass
+  - id: T004
+    description: Transaksi atomik dan laporan
+    status: pass
+  - id: T005
+    description: Frontend dan integrasi
+    status: pass
+  - id: T006
+    description: Docker dan operasional
+    status: blocked
+    reason: Docker CLI tidak tersedia pada sesi verifikasi
+  - id: T007
+    description: Final acceptance
+    status: partial
+verification:
+  frontend_test: pass
+  frontend_check: pass
+  frontend_build: pass
+  backend_test_reported: pass
+  docker_runtime: not_run
+  python312_runtime: not_run
+warnings:
+  - severity: HIGH
+    message: "Docker Compose tidak dapat dijalankan pada sesi ini karena Docker CLI tidak tersedia."
+  - severity: HIGH
+    message: "Backend perlu dijalankan ulang dengan Python 3.12 dan PostgreSQL di mesin target sebelum klaim rilis final."
