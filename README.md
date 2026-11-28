@@ -23,8 +23,8 @@ teknis.
 - Antarmuka kasir dan halaman administrasi untuk menu, stok, dan laporan.
 
 Konfirmasi QRIS pada aplikasi adalah konfirmasi manual oleh kasir, bukan
-verifikasi dari payment gateway. Detail endpoint dan batasan API tersedia di
-[`docs/API.md`](docs/API.md).
+verifikasi dari payment gateway. Endpoint dan skema request/response dapat
+dilihat pada `backend/app/routers/` dan `backend/app/schemas/`.
 
 ## Persyaratan
 
@@ -123,6 +123,7 @@ npm run check
 npm run build
 ```
 
-Runbook untuk migration, backup/restore, dan pemeriksaan operasional ada di
-[`docs/RUNBOOK.md`](docs/RUNBOOK.md). Backup/restore dan deployment Docker
-tidak dinyatakan berhasil diuji; lihat status verifikasi di runbook.
+Skrip backup dan restore PostgreSQL tersedia di
+[`scripts/backup-db.ps1`](scripts/backup-db.ps1) dan
+[`scripts/restore-db.ps1`](scripts/restore-db.ps1). Backup/restore dan
+deployment Docker tidak dinyatakan berhasil diuji.
