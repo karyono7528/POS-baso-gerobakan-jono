@@ -18,3 +18,4 @@ frontend/.svelte-kit/
 *.sqlite
 *.sqlite3
 backups/
+docs/
